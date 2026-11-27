@@ -1,0 +1,9 @@
+   1 08:46:07 toolpack    loaded          key=-      field=-   screen=-
+   2 08:46:09 connect     ok              key=-      field=-   screen=ba02cc6364
+   3 08:46:09 read_screen ok              key=-      field=-   screen=ba02cc6364
+   4 08:46:09 fill_field  ok              key=-      field=1   screen=ba02cc6364
+   5 08:46:10 press_key   ok              key=Enter  field=-   screen=ba02cc6364
+   6 08:46:11 fill_field  ok              key=-      field=1   screen=419888f22d
+   7 08:46:14 press_key   ok              key=Enter  field=-   screen=419888f22d
+   8 08:46:15 disconnect  ok              key=-      field=-   screen=-
+# 8 entries; outcomes={'loaded': 1, 'ok': 7}; keys={'Enter': 2}; hash chain linked: True
