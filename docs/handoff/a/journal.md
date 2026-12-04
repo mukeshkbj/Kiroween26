@@ -378,3 +378,10 @@ apostrophe fell in column 72 -> IEF629I; shortened the PARM.)
   the pre-flight caught it (port 3271 had no listener). Now that the live work
   is regular, a stand-in that stays up (e.g. a compose service) is worth doing.
 - Re-run on integration after the d-5 merge.
+
+## 2026-11-16 Live e2e on main + submission review
+
+- Official seance-insurance run on main `ce36e0a`: 3/3 PASS, live lookup from COBOL, all four of D's checks hold, and the stream passes the integrator's stricter check_stream. No update was sent.
+- The stand-in had died with the IDE session again (second time). That is why I now offer to containerise it.
+- Submission review: `submission-review-2026-11-16.md`. The engineering is ready; the package is not (README, one-command run, live demo 3x, honest wording on KICKS and the tk4 map). One early commit (`ed7aed2`) holds TK4-'s default HERC01 password; it is not on main; this is the user's decision.
+
