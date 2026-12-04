@@ -4,7 +4,7 @@
 
 My entry for [Kiroween 2026](https://kiroween.devpost.com/), **Frankenstein** category. Built with [Kiro](https://kiro.dev) between 30 Oct and 4 Dec 2026.
 
-- **Try it now, no install:** https://mukeshkbj.github.io/kiroween26/ (replay mode: recorded sessions, labelled `REPLAY` on screen)
+- **Try it now, no install:** https://mukeshkbj.github.io/Kiroween26/ (replay mode: recorded sessions, labelled `REPLAY` on screen)
 - **Demo video (under 3 minutes):** see the Devpost entry
 - **How Kiro was used:** [below](#how-kiro-was-used), and the dated journal in [`docs/kiro-journal.md`](docs/kiro-journal.md)
 
@@ -40,7 +40,7 @@ Nothing here claims to be production z/OS.
 ## Run it
 
 ### 1. In your browser, no install (replay)
-Open **https://mukeshkbj.github.io/kiroween26/**. Pick a scenario in the header (`lookup`, `commit-approve`, `commit-deny`, `injection`, …), choose **Seance Insurance (simulated)**, and follow the hint line ("Replay is waiting for you to…"). These are recorded sessions from the real agent, played through the same transport as the websocket.
+Open **https://mukeshkbj.github.io/Kiroween26/**. Pick a scenario in the header (`lookup`, `commit-approve`, `commit-deny`, `injection`, …), choose **Seance Insurance (simulated)**, and follow the hint line ("Replay is waiting for you to…"). These are recorded sessions from the real agent, played through the same transport as the websocket.
 
 Locally: `cd web && npm ci && npm run dev:mock`, then open http://localhost:5173.
 

@@ -2,7 +2,7 @@ import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  // GitHub Pages serves the replay demo under /kiroween26/; local dev and tests keep '/'.
+  // GitHub Pages serves the replay demo under the repo path; local dev and tests keep '/'.
   base: process.env.VITE_BASE ?? '/',
   plugins: [react()],
   server: { fs: { allow: ['..'] } },
