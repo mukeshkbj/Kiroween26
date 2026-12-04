@@ -187,8 +187,6 @@
 }
 .term-oia > * { font-size: 0.85em; }
 
-}
-
 @media (prefers-reduced-motion: reduce) {
   .planchette-settle { animation: none; }
 }
